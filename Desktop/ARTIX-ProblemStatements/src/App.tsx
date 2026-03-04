@@ -413,8 +413,8 @@ function App() {
               <div>
                 <h4 className="font-bold mb-4">Quick Info</h4>
                 <ul className="space-y-2 text-sm text-gray-400">
-                  <li>79 Problem Statements</li>
-                  <li>13 Technical Domains</li>
+                  <li>81 Problem Statements</li>
+                  <li>14 Technical Domains</li>
                   <li>24-Hour Hackathon</li>
                   <li>3 Members per Team</li>
                 </ul>
